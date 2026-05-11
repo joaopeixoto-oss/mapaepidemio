@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta http-equiv="X-UA-Compatible" content="ie=edge" />
+<title>Markmap</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+}
+html {
+  font-family: ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
+    'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+}
+#mindmap {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+.markmap-dark {
+  background: #27272a;
+  color: white;
+}
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/markmap-toolbar@0.18.12/dist/style.css">
+</head>
+<body>
+<svg id="mindmap"></svg>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script><script src="https://cdn.jsdelivr.net/npm/markmap-view@0.18.12/dist/browser/index.js"></script><script src="https://cdn.jsdelivr.net/npm/markmap-toolbar@0.18.12/dist/index.js"></script><script>((r) => {
+          setTimeout(r);
+        })(() => {
+  const { markmap, mm } = window;
+  const toolbar = new markmap.Toolbar();
+  toolbar.attach(mm);
+  const el = toolbar.render();
+  el.setAttribute("style", "position:absolute;bottom:20px;right:20px");
+  document.body.append(el);
+})</script><script>((getMarkmap, getOptions, root2, jsonOptions) => {
+              const markmap = getMarkmap();
+              window.mm = markmap.Markmap.create(
+                "svg#mindmap",
+                (getOptions || markmap.deriveOptions)(jsonOptions),
+                root2
+              );
+              if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+                document.documentElement.classList.add("markmap-dark");
+              }
+            })(() => window.markmap,null,{"content":"Epidemiologia","children":[{"content":"Defini&#xe7;&#xe3;o","children":[{"content":"Ci&#xea;ncia que estuda o processo sa&#xfa;de-doen&#xe7;a em coletividades humanas","children":[],"payload":{"tag":"li","lines":"3,4"}},{"content":"Analisa distribui&#xe7;&#xe3;o e determinantes das doen&#xe7;as","children":[],"payload":{"tag":"li","lines":"4,5"}},{"content":"Base para planejamento e avalia&#xe7;&#xe3;o em sa&#xfa;de p&#xfa;blica","children":[],"payload":{"tag":"li","lines":"5,7"}}],"payload":{"tag":"h2","lines":"2,3"}},{"content":"Aplica&#xe7;&#xf5;es principais","children":[{"content":"Diagn&#xf3;stico da situa&#xe7;&#xe3;o de sa&#xfa;de","children":[{"content":"Coleta de dados:","children":[{"content":"Demogr&#xe1;ficos","children":[],"payload":{"tag":"li","lines":"11,12"}},{"content":"Sociais","children":[],"payload":{"tag":"li","lines":"12,13"}},{"content":"Econ&#xf4;micos","children":[],"payload":{"tag":"li","lines":"13,14"}},{"content":"Ambientais","children":[],"payload":{"tag":"li","lines":"14,15"}}],"payload":{"tag":"li","lines":"10,15"}},{"content":"Constru&#xe7;&#xe3;o de indicadores de sa&#xfa;de","children":[],"payload":{"tag":"li","lines":"15,16"}},{"content":"Identifica&#xe7;&#xe3;o de problemas populacionais","children":[],"payload":{"tag":"li","lines":"16,17"}},{"content":"Formula&#xe7;&#xe3;o de hip&#xf3;teses e planos de a&#xe7;&#xe3;o","children":[],"payload":{"tag":"li","lines":"17,19"}}],"payload":{"tag":"h3","lines":"9,10"}},{"content":"Investiga&#xe7;&#xe3;o etiol&#xf3;gica","children":[{"content":"Identifica&#xe7;&#xe3;o de causas das doen&#xe7;as","children":[],"payload":{"tag":"li","lines":"20,21"}},{"content":"Modelos explicativos:","children":[{"content":"Unicausal (um agente &#x2192; uma doen&#xe7;a)","children":[],"payload":{"tag":"li","lines":"22,23"}},{"content":"Multicausal (m&#xfa;ltiplos fatores de risco)","children":[],"payload":{"tag":"li","lines":"23,24"}}],"payload":{"tag":"li","lines":"21,24"}},{"content":"Exemplos:","children":[{"content":"Asma","children":[],"payload":{"tag":"li","lines":"25,26"}},{"content":"Doen&#xe7;as coronarianas","children":[],"payload":{"tag":"li","lines":"26,28"}}],"payload":{"tag":"li","lines":"24,28"}}],"payload":{"tag":"h3","lines":"19,20"}},{"content":"Determina&#xe7;&#xe3;o de risco","children":[{"content":"Estima probabilidade de eventos em sa&#xfa;de","children":[],"payload":{"tag":"li","lines":"29,30"}},{"content":"Medidas epidemiol&#xf3;gicas:","children":[{"content":"Risco Relativo (RR)","children":[{"content":"Estudos de coorte","children":[],"payload":{"tag":"li","lines":"32,33"}}],"payload":{"tag":"li","lines":"31,33"}},{"content":"Odds Ratio (OR)","children":[{"content":"Estudos caso-controle","children":[],"payload":{"tag":"li","lines":"34,36"}}],"payload":{"tag":"li","lines":"33,36"}}],"payload":{"tag":"li","lines":"30,36"}}],"payload":{"tag":"h3","lines":"28,29"}},{"content":"Progn&#xf3;stico","children":[{"content":"Evolu&#xe7;&#xe3;o das doen&#xe7;as","children":[],"payload":{"tag":"li","lines":"37,38"}},{"content":"Probabilidade de complica&#xe7;&#xf5;es","children":[],"payload":{"tag":"li","lines":"38,39"}},{"content":"Tempo de sobrevida","children":[],"payload":{"tag":"li","lines":"39,40"}},{"content":"Uso de:","children":[{"content":"Fatores progn&#xf3;sticos","children":[],"payload":{"tag":"li","lines":"41,42"}},{"content":"Biomarcadores","children":[],"payload":{"tag":"li","lines":"42,43"}}],"payload":{"tag":"li","lines":"40,43"}},{"content":"Apoio &#xe0; decis&#xe3;o terap&#xea;utica","children":[],"payload":{"tag":"li","lines":"43,45"}}],"payload":{"tag":"h3","lines":"36,37"}},{"content":"Avalia&#xe7;&#xe3;o de testes diagn&#xf3;sticos","children":[{"content":"Compara&#xe7;&#xe3;o com padr&#xe3;o-ouro","children":[],"payload":{"tag":"li","lines":"46,47"}},{"content":"Medidas de desempenho:","children":[{"content":"Sensibilidade","children":[],"payload":{"tag":"li","lines":"48,49"}},{"content":"Especificidade","children":[],"payload":{"tag":"li","lines":"49,50"}},{"content":"Acur&#xe1;cia","children":[],"payload":{"tag":"li","lines":"50,51"}}],"payload":{"tag":"li","lines":"47,51"}},{"content":"Uso cl&#xed;nico:","children":[{"content":"Triagem (alta sensibilidade)","children":[],"payload":{"tag":"li","lines":"52,53"}},{"content":"Confirma&#xe7;&#xe3;o (alta especificidade)","children":[],"payload":{"tag":"li","lines":"53,55"}}],"payload":{"tag":"li","lines":"51,55"}}],"payload":{"tag":"h3","lines":"45,46"}},{"content":"Planejamento de servi&#xe7;os de sa&#xfa;de","children":[{"content":"Uso de indicadores epidemiol&#xf3;gicos","children":[],"payload":{"tag":"li","lines":"56,57"}},{"content":"Organiza&#xe7;&#xe3;o baseada em necessidades reais","children":[],"payload":{"tag":"li","lines":"57,58"}},{"content":"Estrat&#xe9;gia Sa&#xfa;de da Fam&#xed;lia","children":[],"payload":{"tag":"li","lines":"58,59"}},{"content":"Abordagem territorial","children":[],"payload":{"tag":"li","lines":"59,61"}}],"payload":{"tag":"h3","lines":"55,56"}},{"content":"Vigil&#xe2;ncia epidemiol&#xf3;gica","children":[{"content":"Monitoramento cont&#xed;nuo da sa&#xfa;de populacional","children":[],"payload":{"tag":"li","lines":"62,63"}},{"content":"Detec&#xe7;&#xe3;o precoce de surtos e epidemias","children":[],"payload":{"tag":"li","lines":"63,64"}},{"content":"A&#xe7;&#xf5;es r&#xe1;pidas de controle","children":[],"payload":{"tag":"li","lines":"64,66"}}],"payload":{"tag":"h3","lines":"61,62"}},{"content":"Outros usos","children":[{"content":"Descri&#xe7;&#xe3;o de quadros cl&#xed;nicos","children":[],"payload":{"tag":"li","lines":"67,68"}},{"content":"Identifica&#xe7;&#xe3;o de s&#xed;ndromes","children":[],"payload":{"tag":"li","lines":"68,69"}},{"content":"Classifica&#xe7;&#xe3;o de doen&#xe7;as","children":[],"payload":{"tag":"li","lines":"69,70"}},{"content":"Avalia&#xe7;&#xe3;o cr&#xed;tica de estudos cient&#xed;ficos","children":[],"payload":{"tag":"li","lines":"70,72"}}],"payload":{"tag":"h3","lines":"66,67"}}],"payload":{"tag":"h2","lines":"7,8"}},{"content":"S&#xed;ntese","children":[{"content":"Ferramenta central para interven&#xe7;&#xe3;o em sa&#xfa;de","children":[],"payload":{"tag":"li","lines":"73,74"}},{"content":"Integra:","children":[{"content":"Produ&#xe7;&#xe3;o de dados","children":[],"payload":{"tag":"li","lines":"75,76"}},{"content":"An&#xe1;lise de risco","children":[],"payload":{"tag":"li","lines":"76,77"}},{"content":"Avalia&#xe7;&#xe3;o de interven&#xe7;&#xf5;es","children":[],"payload":{"tag":"li","lines":"77,78"}}],"payload":{"tag":"li","lines":"74,78"}}],"payload":{"tag":"h2","lines":"72,73"}}],"payload":{"tag":"h1","lines":"0,1"}},null)</script>
+</body>
+</html>
